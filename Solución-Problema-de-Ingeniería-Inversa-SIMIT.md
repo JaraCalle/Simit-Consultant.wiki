@@ -18,3 +18,8 @@ En este punto surgió una complicación técnica, ya que si ese captcha era vali
 
 4. Así que para buscar por todos los medios posibles dicho algoritmo, volví a la pagina principal de SIMIT y recargue la página con el inspector de red abierto, para capturar absolutamente todos los paquetes entrantes y salientes. Fue así cómo luego de un largo rato leyendo los paquetes, encontré un javascript que contenía el algoritmo de hasheo para resolver el captcha.
 
+<img alt="image" src="https://github.com/user-attachments/assets/967434e8-e47c-40f2-b4cf-ab34d3565876" />
+
+5. Teniendo ese algoritmo ahora solo fue cuestión de traducirlo a python, copiar los headers y enviar la consulta desde mi app.
+
+De esta forma conseguimos bypasear la validación de captcha de la página y logramos entre comillas, falsificar la firma para poder hacer consultas por HTTP!

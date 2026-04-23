@@ -1,0 +1,5 @@
+Aún queda mucho cómo mejorar el programa. Principalmente considero que el primer paso a seguir, debe ser la implementación de pruebas formales, tanto unitarias, cómo de integración. De esta forma se formalizaria el plan de pruebas y se estableceria una ruta para checking de errores.
+
+Por parte del aplicativo, se puede mejorar implementando hilos para las consultas masivas, apesar de que ya implementé asincronismo. Tener un pool de hilos podría optimizar aun mucho mas el tiempo de carga para multiples consultas.
+
+Otra mejora futura a implementar es de cara a la base de datos. Es necesario normalizar y extrar mas tablas desde la base de datos. Por ejemplo, el campo multas, el campo estado y tipo consulta pueden ser nuevas tablas aplicando una correcta normalización y estandarización de los datos.
